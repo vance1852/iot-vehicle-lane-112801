@@ -1,0 +1,63 @@
+{
+  "models": {
+    "N2": {
+      "axles": 2,
+      "gross_kg": 9500,
+      "road_width_mm": 2470,
+      "registration_width_mm": 2520,
+      "change_invalidates": {
+        "box": [
+          "gross",
+          "envelope"
+        ],
+        "battery": [
+          "gross"
+        ],
+        "axle": [
+          "gross",
+          "axle"
+        ]
+      }
+    }
+  },
+  "vehicles": {
+    "V05": {
+      "model": "N2",
+      "chassis": "C5"
+    },
+    "V06": {
+      "model": "N2",
+      "chassis": "C6"
+    }
+  },
+  "lanes": {
+    "short": [
+      "entry",
+      "scale1",
+      "door"
+    ],
+    "long": [
+      "entry",
+      "merge",
+      "scale2",
+      "portal",
+      "door"
+    ],
+    "return": [
+      "merge",
+      "ramp"
+    ],
+    "isolated": [
+      "south",
+      "portal-b"
+    ]
+  },
+  "device_channels": [
+    "checker",
+    "desk",
+    "lane",
+    "portal",
+    "scale1",
+    "scale2"
+  ]
+}
